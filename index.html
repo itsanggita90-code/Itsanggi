@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09070b">
+<title>ITS ANGGI EXCLUSIVE</title>
+<style>
+:root{--bg:#09070b;--panel:#171019;--pink:#ff4fa3;--soft:#f7d8e8;--muted:#bca9b6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#492039 0,transparent 48%),var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}
+body.locked{overflow:hidden}.wrap{width:min(1100px,92%);margin:auto}
+header{padding:22px 0;border-bottom:1px solid #ffffff18;background:#09070bdc;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:19px;font-weight:900;letter-spacing:1.5px}.brand span{color:var(--pink)}
+nav a,.cta{color:#fff;text-decoration:none;border:1px solid #ff4fa366;border-radius:999px;padding:11px 17px;font-weight:bold;font-size:13px}
+.hero{text-align:center;padding:68px 0 42px}.tag{color:var(--pink);font-size:11px;letter-spacing:4px;font-weight:bold}
+h1{font-size:clamp(36px,7vw,68px);margin:14px 0 12px;letter-spacing:1px}h1 span{color:var(--pink)}
+.hero p{color:var(--soft);font-size:clamp(15px,2vw,18px);margin:0 auto;max-width:620px;line-height:1.65}
+.pill{display:inline-block;margin-top:19px;border:1px solid #ff4fa366;color:#ffd8ea;border-radius:99px;padding:8px 13px;font-size:12px}
+.section{padding:24px 0 38px}.section h2{font-size:24px;margin:0 0 7px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+.video-card,.photo{background:var(--panel);border:1px solid #ffffff1b;border-radius:18px;overflow:hidden;box-shadow:0 14px 35px #0005}
+video{display:block;width:100%;max-height:660px;background:#000}.video-caption{padding:14px 16px;color:#f7d8e8;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo img{display:block;width:100%;height:390px;object-fit:cover}
+.caption{padding:12px 14px;color:var(--soft);font-size:13px}
+.contact{text-align:center;padding:36px 20px;margin:24px 0 55px;background:linear-gradient(130deg,#24101e,#39162c);border:1px solid #ff4fa355;border-radius:22px}
+.contact h2{margin:0 0 10px}.contact p{color:var(--soft);line-height:1.6}.cta{display:inline-block;background:var(--pink);border-color:var(--pink);color:#210b18;padding:14px 22px;margin-top:8px}
+footer{text-align:center;border-top:1px solid #ffffff18;padding:22px;color:#907f8b;font-size:12px}
+.gate{position:fixed;inset:0;z-index:10;background:#070509f5;display:flex;align-items:center;justify-content:center;padding:20px}
+.gate-box{width:min(460px,100%);text-align:center;padding:30px 24px;border:1px solid #ff4fa366;border-radius:22px;background:linear-gradient(145deg,#21101d,#100c13);box-shadow:0 25px 90px #000}
+.age{font-size:46px;font-weight:900;color:var(--pink);margin-bottom:5px}.gate h2{margin:5px 0 12px}.gate p{font-size:14px;color:var(--soft);line-height:1.65}
+.gate-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.gate button{cursor:pointer;border:0;border-radius:99px;padding:13px 19px;font-weight:bold}.yes{background:var(--pink);color:#210b18}.no{background:#352b36;color:white}
+.small{font-size:11px!important;color:#a996a3!important;margin-top:16px}
+@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.photo img{height:300px}.hero{padding:54px 0 32px}}
+@media(max-width:440px){.gallery{grid-template-columns:1fr}.photo img{height:auto;max-height:520px;object-fit:contain;background:#050407}.brand{font-size:15px}}
+</style>
+</head>
+<body class="locked">
+<div class="gate" id="ageGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+ <div class="gate-box">
+  <div class="age">18+</div>
+  <h2 id="gateTitle">Konten khusus dewasa</h2>
+  <p>Website <b>ITS ANGGI EXCLUSIVE</b> hanya ditujukan bagi pengunjung berusia 18 tahun ke atas. Dengan melanjutkan, kamu menyatakan bahwa kamu sudah berusia minimal 18 tahun dan diizinkan mengakses konten dewasa sesuai hukum yang berlaku di tempatmu.</p>
+  <div class="gate-actions">
+   <button class="yes" onclick="enterSite()">Saya berusia 18+</button>
+   <button class="no" onclick="leaveSite()">Saya belum 18</button>
+  </div>
+  <p class="small">Pemeriksaan usia ini berbasis pernyataan pengunjung, bukan verifikasi identitas.</p>
+ </div>
+</div>
+<header><div class="wrap"><nav><div class="brand">ITS ANGGI <span>EXCLUSIVE</span></div><a href="#kontak">Hubungi Admin</a></nav></div></header>
+<main class="wrap">
+ <section class="hero">
+  <div class="tag">PRIVATE • EXCLUSIVE • 18+</div>
+  <h1>ITS ANGGI <span>EXCLUSIVE</span></h1>
+  <p>Open vcs &amp; Member VIP ya syang 🥰😘</p>
+  <div class="pill">KHUSUS PENGUNJUNG 18+</div>
+ </section>
+ <section class="section" id="video">
+  <h2>Video Exclusive</h2><p class="sub">Video pilihan dari koleksi Anggi.</p>
+  <div class="video-card"><video controls playsinline preload="metadata"><source src="media/video-anggi.mp4" type="video/mp4">Browser kamu tidak mendukung pemutar video.</video><div class="video-caption">ITS ANGGI EXCLUSIVE · Video utama</div></div>
+ </section>
+ <section class="section" id="foto">
+  <h2>Galeri Foto</h2><p class="sub">Koleksi foto eksklusif.</p>
+  <div class="gallery">
+   <div class="photo"><img src="media/foto-1.jpg" alt="Galeri foto Anggi 1" loading="lazy"><div class="caption">Anggi · Foto 01</div></div>
+   <div class="photo"><img src="media/foto-2.jpg" alt="Galeri foto Anggi 2" loading="lazy"><div class="caption">Anggi · Foto 02</div></div>
+   <div class="photo"><img src="media/foto-3.jpg" alt="Galeri foto Anggi 3" loading="lazy"><div class="caption">Anggi · Foto 03</div></div>
+  </div>
+ </section>
+ <section class="contact" id="kontak">
+  <h2>Login &amp; Member VIP</h2>
+  <p>Untuk informasi akses dan keanggotaan, silakan hubungi admin melalui WhatsApp.</p>
+  <a class="cta" href="https://wa.me/6288706045584?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20akses%20ITS%20ANGGI%20EXCLUSIVE." target="_blank" rel="noopener">HUBUNGI ADMIN VIA WHATSAPP</a>
+ </section>
+</main>
+<footer>ITS ANGGI EXCLUSIVE · 18+ · Konten pribadi</footer>
+<script>
+function enterSite(){sessionStorage.setItem('anggi18','yes');document.getElementById('ageGate').style.display='none';document.body.classList.remove('locked')}
+function leaveSite(){document.getElementById('gateTitle').textContent='Akses tidak diizinkan';document.querySelector('.gate-box p').textContent='Silakan tutup halaman ini. Website ini hanya untuk pengunjung berusia 18 tahun ke atas.';document.querySelector('.gate-actions').style.display='none'}
+if(sessionStorage.getItem('anggi18')==='yes'){document.getElementById('ageGate').style.display='none';document.body.classList.remove('locked')}
+</script>
+</body>
+</html>
